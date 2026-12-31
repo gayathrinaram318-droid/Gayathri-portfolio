@@ -2,7 +2,7 @@
 
 Welcome to my personal portfolio! I am a final-year Computer Science Engineering student interested in software development, Python, and web technologies.
 
-🌐 Visit my portfolio: https://charming-gelato-0219f4.netlify.app
+🌐 Visit my portfolio:https://dancing-blancmange-2b7c1e.netlify.app
 
 🚀 About Me
 

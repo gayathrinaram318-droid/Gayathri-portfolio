@@ -62,7 +62,7 @@ Technologies: Python, SQLite
 
 - LinkedIn: https://www.linkedin.com/in/gayathri-naram-7bb269367
 - GitHub: https://github.com/gayathrinaram318-droid
-- Portfolio: https://charming-gelato-0219f4.netlify.app
+- Portfolio:https://dancing-blancmange-2b7c1e.netlify.app
 
 ---
 
